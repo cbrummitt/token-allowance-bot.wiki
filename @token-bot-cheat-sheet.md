@@ -75,7 +75,7 @@ Write a number between `/give` and `@user_name`. The number of tokens can be a n
 
 #### Trying to `/give` but you don't have any tokens left
 
-If you don't have any more tokens to give, then the bot will respond with an error message:
+If you don't have any more tokens to give, then the bot will respond with a message like this:
 
 <img src="https://github.com/cbrummitt/Rocket_token_bot_tutorial/blob/master/images/message_no_tokens_left.png" alt="Error message for giving tokens when you do not have any tokens to give" width="800">
 
