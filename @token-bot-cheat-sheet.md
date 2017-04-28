@@ -7,7 +7,6 @@ In the commands below, replace `@user` by the user name of someone, such as `@Ba
 | Command            | What the bot does           | 
 | :---------------- |:-------------| 
 | `/give @user`      | **gives** one of your tokens to `@user` | 
-| `/revoke @user`      | **revokes** one token from `@user`      | 
 | `/status` | shows the **status of your tokens** (given and received) | 
 | `/status @user` | shows the **status of someone else's tokens** (given and received) | 
 | `/leaderboard` | lists the **10 people who hold the most tokens** from other people | 
@@ -46,9 +45,7 @@ Only if you do the command in a public channel.
 | Advanced command            | What the bot does           | 
 | :---------------- |:-------------| 
 | `/give 2 @user` | gives two tokens to `@user` |
-| `/revoke five @user` | revokes five tokens from `@user` |
 | `/give all @user` | gives all your remaining tokens to `@user` |
-| `/revoke all @user` | revokes all of your tokens that `@user` currently holds |
 
 ### Change the size of the leaderboard 
 
@@ -81,24 +78,6 @@ Write a number between `/give` and `@user_name`. The number of tokens can be a n
 If you don't have any more tokens to give, then the bot will respond with an error message:
 
 <img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/give%20-%20error%20for%20do%20not%20have%20any%20tokens%20left.png" alt="Error message for giving tokens when you do not have any tokens to give" width="800">
-
-### Revoking tokens
-
-The `/revoke` command has the same syntax as the `/give` command. Just replace `/give` by `/revoke`.
-
-#### Revoke one token
-
-<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20%40user.png" alt="Example of revoking one token" width="800">
-
-#### Revoke multiple tokens
-
-<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/:revoke%20all%20%40user.png" alt="Example of revoking multiple tokens" width="800">
-
-#### Trying to `/revoke` from someone who does not have any tokens from you
-
-If you try to revoke tokens from someone who does not currently hold any tokens given by you, then the bot responds with an error message:
-
-<img src="https://github.com/cbrummitt/token-bot/blob/master/examples-screenshots/revoke%20-%20error%20message%20for%20none%20given.png" alt="Error message for revoking tokens when that person does not currently hold any tokens given by you" width="800">
 
 ### Status
 
